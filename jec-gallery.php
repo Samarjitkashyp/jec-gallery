@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       JEC Gallery
- * Plugin URI:        https://jecassam.ac.in/
+ * Plugin URI:        https://github.com/Samarjitkashyp/jec-gallery
  * Description:       Fast, lightweight WordPress photo gallery and image gallery plugin with responsive 2-column mobile grid, [jec_gallery] shortcode, CPT support, and per-post lightbox.
  * Version:           1.0.1
  * Requires at least: 5.8
